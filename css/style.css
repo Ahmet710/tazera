@@ -1,0 +1,107 @@
+/* TAZERA - Temel Marka, Renk ve Arayüz Kuralları (v1.5) */
+:root {
+    --tazera-green: #198754;
+    --tazera-green-dark: #146c43;
+    --tazera-mint: #ecfdf5;
+    --tazera-amber: #f59e0b;
+    --tazera-coral: #ef4444;
+    --tazera-slate: #1e293b;
+}
+
+body {
+    background: linear-gradient(180deg, #f0fdf4 0%, #f8fafc 260px, #f8fafc 100%);
+    color: var(--tazera-slate);
+    min-height: 100vh;
+}
+
+/* Üst Menü */
+.navbar.bg-success {
+    background: linear-gradient(90deg, #15803d 0%, #198754 55%, #0d9488 100%) !important;
+}
+
+.navbar-brand {
+    letter-spacing: -0.02em;
+    font-size: 1.3rem;
+}
+
+/* Kartlar */
+.card {
+    border-radius: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.65rem 1.4rem rgba(21, 128, 61, 0.1) !important;
+}
+
+/* Tablolar */
+.table thead th {
+    font-weight: 600;
+    color: #334155;
+    border-bottom-width: 1px;
+}
+
+.table tbody tr {
+    transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(25, 135, 84, 0.06);
+}
+
+/* Butonlar ve Rozetler */
+.btn {
+    transition: all 0.15s ease;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+    border-color: #15803d;
+}
+
+.btn-success:hover,
+.btn-success:focus {
+    background: linear-gradient(135deg, #15803d 0%, #166534 100%);
+    border-color: #166534;
+    box-shadow: 0 4px 12px rgba(21, 128, 61, 0.25);
+}
+
+.badge {
+    font-weight: 600;
+    letter-spacing: 0.01em;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.tazera-expiry-box {
+    min-width: 150px;
+}
+
+@media (max-width: 576px) {
+    .tazera-expiry-box {
+        min-width: 110px;
+    }
+
+    .card {
+        border-radius: 0.85rem;
+    }
+
+    .table th,
+    .table td {
+        white-space: nowrap;
+    }
+}
