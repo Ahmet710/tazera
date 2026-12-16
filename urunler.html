@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAZERA - Ürünlerim</title>
+    <!-- Bootstrap 5.3 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Özel Tasarım Dosyamız -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="js/assets/img/tazera_logo.png">
+</head>
+<body class="bg-light">
+
+    <!-- Navbar (Gezinti Menüsü) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+                <img src="js/assets/img/tazera_logo.png" alt="TAZERA Logo" width="34" height="34" class="rounded-circle object-fit-cover bg-white">
+                <span class="fs-4">TAZERA</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Kontrol Paneli</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="urunler.html">Ürünlerim</a></li>
+                    <li class="nav-item"><a class="nav-link" href="urun_ekle.html">Ürün Ekle</a></li>
+                    <li class="nav-item"><a class="nav-link" href="stoklar.html">Stok Analizi 📦</a></li>
+                    <li class="nav-item"><a class="nav-link" href="hakkinda.html">Hakkında</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Ana İçerik Alanı -->
+    <main class="container my-5">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4 gap-3">
+            <div>
+                <h2 class="fw-bold mb-1">Gıda Stoklarım 🧺</h2>
+                <p class="text-muted mb-0">Tüm gıdalarını incele, ara, filtrele veya tüketildi olarak işaretle.</p>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+                <button type="button" onclick="exportBackupJSON()" class="btn btn-outline-secondary fw-semibold rounded-3 shadow-sm px-3 py-2">
+                    ⬇️ Yedek İndir
+                </button>
+                <label class="btn btn-outline-primary fw-semibold rounded-3 shadow-sm px-3 py-2 mb-0" style="cursor: pointer;">
+                    ⬆️ Yedek Yükle
+                    <input type="file" id="importJsonInput" accept=".json" class="d-none" onchange="importBackupJSON(event)">
+                </label>
+                <a href="urun_ekle.html" class="btn btn-success fw-bold rounded-3 shadow-sm px-4 py-2">
+                    ➕ Yeni Ürün Ekle
+                </a>
+            </div>
+        </div>
+
+        <!-- Arama ve Filtre Paneli -->
+        <div class="card border-0 shadow-sm rounded-4 p-3 bg-white mb-4">
+            <div class="row g-3 align-items-center">
+                <!-- Canlı Arama Kutusu -->
+                <div class="col-md-5">
+                    <input type="text" id="searchInput" class="form-control rounded-3" placeholder="🔍 Ürün adı ile ara...">
+                </div>
+                <!-- Durum ve Saklama Yeri Filtre Butonları -->
+                <div class="col-md-7">
+                    <div class="d-flex flex-wrap gap-1 justify-content-md-end" id="filterBtnGroup" role="group" aria-label="Durum ve Saklama Filtreleri">
+                        <button type="button" class="btn btn-sm btn-success active rounded-3" data-filter="all">📋 Tümü</button>
+                        <button type="button" class="btn btn-sm btn-outline-success rounded-3" data-filter="Buzdolabı">❄️ Buzdolabı</button>
+                        <button type="button" class="btn btn-sm btn-outline-success rounded-3" data-filter="Kiler">🗄️ Kiler</button>
+                        <button type="button" class="btn btn-sm btn-outline-success rounded-3" data-filter="Dondurucu">🧊 Dondurucu</button>
+                        <button type="button" class="btn btn-sm btn-outline-success rounded-3" data-filter="consumed">✅ Tüketilen</button>
+                        <button type="button" class="btn btn-sm btn-outline-success rounded-3" data-filter="wasted">🗑️ İsraf</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ürünler Tablosu -->
+        <div class="card border-0 shadow-sm rounded-4 p-4 bg-white">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Ürün Adı</th>
+                            <th>Kategori</th>
+                            <th>Miktar</th>
+                            <th>Konum</th>
+                            <th>Tarih / Tür</th>
+                            <th>Kalan Süre</th>
+                            <th class="text-end">İşlemler</th>
+                        </tr>
+                    </thead>
+                    <tbody id="product-list-body">
+                        <!-- JavaScript ile dinamik olarak doldurulacak -->
+                        <tr>
+                            <td colspan="7" class="text-center text-muted py-4">Henüz kayıtlı ürün bulunmuyor.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- JavaScript Dosyalarımız -->
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/ui.js"></script>
+
+    <!-- Bootstrap JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

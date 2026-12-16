@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAZERA - Hakkında & Proje Vizyonu</title>
+    <!-- Bootstrap 5.3 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Özel Tasarım Dosyamız -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="js/assets/img/tazera_logo.png">
+</head>
+<body class="bg-light">
+
+    <!-- Navbar (Gezinti Menüsü) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+                <img src="js/assets/img/tazera_logo.png" alt="TAZERA Logo" width="34" height="34" class="rounded-circle object-fit-cover bg-white">
+                <span class="fs-4">TAZERA</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Kontrol Paneli</a></li>
+                    <li class="nav-item"><a class="nav-link" href="urunler.html">Ürünlerim</a></li>
+                    <li class="nav-item"><a class="nav-link" href="urun_ekle.html">Ürün Ekle</a></li>
+                    <li class="nav-item"><a class="nav-link" href="stoklar.html">Stok Analizi 📦</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="hakkinda.html">Hakkında</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero / Başlık Alanı -->
+    <header class="bg-white py-5 border-bottom shadow-sm mb-5">
+        <div class="container text-center">
+            <h1 class="display-5 fw-bold text-success mb-2">Tazeliği Koru, İsrafı Önle! 🌍</h1>
+            <p class="lead text-muted mx-auto" style="max-width: 700px;">
+                TAZERA, evsel gıda israfını minimuma indirmek, hane ekonomisine katkı sağlamak ve bilinçli tüketim alışkanlıkları kazandırmak için geliştirilmiş akıllı bir stok takip platformudur.
+            </p>
+        </div>
+    </header>
+
+    <!-- Ana İçerik Alanı -->
+    <main class="container mb-5">
+        <div class="row g-4 justify-content-center">
+            
+            <!-- Sol Sütun: Projenin Amacı ve Özellikleri -->
+            <div class="col-lg-8">
+                
+                <!-- Proje Vizyonu -->
+                <div class="card border-0 shadow-sm rounded-4 p-4 bg-white mb-4">
+                    <h3 class="fw-bold mb-3 text-dark">🎯 Projenin Amacı Nedir?</h3>
+                    <p class="text-muted">
+                        Günümüzde evlerde unutulan, son tüketim tarihi geçtiği için çöpe atılan milyonlarca ton gıda hem dünya kaynaklarını tüketmekte hem de bütçemize zarar vermektedir. TAZERA; buzdolabınızda, dondurucunuzda veya kilerinizde hangi ürünün ne kadar kaldığını tek ekranda görmenizi sağlar.
+                    </p>
+                    <div class="row g-3 mt-2 text-center">
+                        <div class="col-md-4">
+                            <div class="p-3 bg-light rounded-3 border">
+                                <h5 class="fw-bold text-success mb-1">📦 Stok Takibi</h5>
+                                <small class="text-muted">Tüm gıdalar tek yerde</small>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="p-3 bg-light rounded-3 border">
+                                <h5 class="fw-bold text-warning mb-1">⏳ Zamanında Uyarı</h5>
+                                <small class="text-muted">Tarihi geçenleri gör</small>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="p-3 bg-light rounded-3 border">
+                                <h5 class="fw-bold text-primary mb-1">💚 Bütçe Dostu</h5>
+                                <small class="text-muted">İsrafı ve masrafı azalt</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STT ve TETT Bilgilendirme Kartı -->
+                <div class="card border-0 shadow-sm rounded-4 p-4 bg-white mb-4">
+                    <h3 class="fw-bold mb-3 text-dark">📌 Kritik Bilgi: STT ve TETT Farkı</h3>
+                    <div class="mb-3 p-3 rounded-3 bg-danger bg-opacity-10 border-start border-danger border-4">
+                        <h6 class="fw-bold text-danger mb-1">STT (Son Tüketim Tarihi):</h6>
+                        <p class="text-muted mb-0 small">Mikrobiyolojik açıdan çabuk bozulabilen ve insan sağlığı açısından risk oluşturabilecek gıdalar (et, süt, yumurta vb.) için geçerlidir. Bu tarihten sonra <strong>kesinlikle tüketilmemelidir.</strong></p>
+                    </div>
+                    <div class="p-3 rounded-3 bg-primary bg-opacity-10 border-start border-primary border-4">
+                        <h6 class="fw-bold text-primary mb-1">TETT (Tavsiye Edilen Tüketim Tarihi):</h6>
+                        <p class="text-muted mb-0 small">Uygun koşullarda saklandığında kalitesini koruyan kuru gıda, makarna, konserve gibi ürünler için geçerlidir. Tarihi geçse bile ambalajı bozulmamışsa genellikle tüketilebilir.</p>
+                    </div>
+                </div>
+
+                <!-- İsrafı Önleme İpuçları -->
+                <div class="card border-0 shadow-sm rounded-4 p-4 bg-white">
+                    <h3 class="fw-bold mb-3 text-dark">💡 Bilinçli Tüketim İçin 3 Altın Kural</h3>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item bg-transparent border-0 px-0 d-flex align-items-start">
+                            <span class="badge bg-success me-3 mt-1 p-2">01</span>
+                            <div>
+                                <strong class="text-dark">FIFO Kuralı (İlk Giren, İlk Çıkar):</strong> Yeni aldığınız ürünleri arkaya yerleştirin, tarihi daha yakın olanları ön tarafa koyarak önce onları tüketin.
+                            </div>
+                        </li>
+                        <li class="list-group-item bg-transparent border-0 px-0 d-flex align-items-start">
+                            <span class="badge bg-success me-3 mt-1 p-2">02</span>
+                            <div>
+                                <strong class="text-dark">Doğru Saklama Koşulları:</strong> Gıdaları türüne uygun saklama alanlarında (Buzdolabı, Dondurucu, Kiler) muhafaza ederek ömürlerini uzatın.
+                            </div>
+                        </li>
+                        <li class="list-group-item bg-transparent border-0 px-0 d-flex align-items-start">
+                            <span class="badge bg-success me-3 mt-1 p-2">03</span>
+                            <div>
+                                <strong class="text-dark">Planlı Alışveriş:</strong> Alışverişe çıkmadan önce TAZERA uygulamasından stoklarınızı kontrol edin, mükerrer ve gereksiz alışverişten kaçının.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Sağ Sütun: Teknik Künye ve Proje Bilgileri -->
+            <div class="col-lg-4">
+                
+                <!-- Proje Künyesi Kartı -->
+                <div class="card border-0 shadow-sm rounded-4 p-4 bg-white mb-4">
+                    <h4 class="fw-bold mb-3 text-success">⚙️ Proje Künyesi</h4>
+                    <ul class="list-unstyled mb-0 small">
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <span class="text-muted">Proje Adı:</span>
+                            <span class="fw-bold text-dark">TAZERA</span>
+                        </li>
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <span class="text-muted">Kapsam:</span>
+                            <span class="fw-bold text-dark">Gıda İsrafı Takip Platformu</span>
+                        </li>
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <span class="text-muted">Sürüm:</span>
+                            <span class="fw-bold text-success">v1.5 (Stok & Tazelik Güncellemesi)</span>
+                        </li>
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <span class="text-muted">Veri Tabanı:</span>
+                            <span class="fw-bold text-dark">Browser LocalStorage</span>
+                        </li>
+                        <li class="py-2 pt-3 d-flex justify-content-between">
+                            <span class="text-muted">Tasarım Altyapısı:</span>
+                            <span class="fw-bold text-dark">Bootstrap 5.3</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Kullanılan Teknolojiler Kartı -->
+                <div class="card border-0 shadow-sm rounded-4 p-4 bg-white">
+                    <h4 class="fw-bold mb-3 text-success">🛠️ Kullanılan Teknolojiler</h4>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-light text-dark border p-2">HTML5</span>
+                        <span class="badge bg-light text-dark border p-2">CSS3</span>
+                        <span class="badge bg-light text-dark border p-2">Bootstrap 5.3</span>
+                        <span class="badge bg-light text-dark border p-2">JavaScript (ES6+)</span>
+                        <span class="badge bg-light text-dark border p-2">LocalStorage API</span>
+                        <span class="badge bg-light text-dark border p-2">Responsive Design</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer / Alt Bilgi -->
+    <footer class="bg-white py-4 border-top text-center text-muted small">
+        <div class="container">
+            <p class="mb-0">🍏 TAZERA — Geleceğini ve Gıdanı Koru. Okul Projesi Çalışmasıdır.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
